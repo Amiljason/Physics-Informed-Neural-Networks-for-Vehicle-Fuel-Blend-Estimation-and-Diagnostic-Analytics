@@ -1,0 +1,6 @@
+[submodule "IntelligentVehicleMonitoring/diesel_Iso-Butanol"]
+	path = IntelligentVehicleMonitoring/diesel_Iso-Butanol
+	url = https://github.com/Amiljason/cpstone2.git
+[submodule "IntelligentVehicleMonitoring/petrol-Ethanol"]
+	path = IntelligentVehicleMonitoring/petrol-Ethanol
+	url = https://github.com/Amiljason/cpstone.git
